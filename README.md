@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @Itachi-61
+- 👋 Hi, I’m @Aether-Architect
 - 👀 I’m interested in coding
-- 🌱 I’m currently learning DS\ML
+- 🌱 I’m currently learning DS/ML
 - 💞️ I’m looking to collaborate on Education Software
 - 📫 How to reach me linkedin:- https://www.linkedin.com/in/jeet-kumar-0ab029353/
 - 😄 Pronouns: 106
